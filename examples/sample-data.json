@@ -1,0 +1,62 @@
+{
+  "account_overview": {
+    "account_name": "示例校园观察号",
+    "period": "2026-01-01/2026-01-30",
+    "status": "已采集",
+    "followers_total": 1280,
+    "followers_net_change": 96,
+    "views": 84200
+  },
+  "works": [
+    {
+      "work_id": "fictional-001",
+      "title": "示例大学图书馆晚上几点最安静？",
+      "published_at": "2026-01-18T20:30:00+08:00",
+      "content_type": "图文",
+      "views": 52000,
+      "likes": 2100,
+      "comments": 188,
+      "shares": 640,
+      "favorites": 230,
+      "new_followers": 74,
+      "completion_rate": 0.34,
+      "traffic_sources": {
+        "recommendation": 0.88,
+        "search": 0.07,
+        "profile": 0.05
+      },
+      "collection_status": "已采集"
+    },
+    {
+      "work_id": "fictional-002",
+      "title": "示例大学期末周食堂观察",
+      "published_at": "2026-01-24T12:10:00+08:00",
+      "content_type": "短视频",
+      "views": 18100,
+      "likes": 420,
+      "comments": 36,
+      "shares": 55,
+      "favorites": 28,
+      "new_followers": 12,
+      "completion_rate": 0.29,
+      "traffic_sources": {
+        "recommendation": 0.76,
+        "search": 0.12,
+        "profile": 0.12
+      },
+      "collection_status": "部分采集"
+    }
+  ],
+  "comments": [
+    {"text": "想看宿舍和自习室", "theme": "内容请求"},
+    {"text": "期末周真的很有共鸣", "theme": "情绪认同"}
+  ],
+  "collection_metadata": {
+    "collected_at": "2026-01-31T10:00:00+08:00",
+    "source": "虚构示例数据",
+    "method": "结构化 JSON",
+    "missing_modules": ["follower_demographics"],
+    "pagination_checked": true,
+    "notes": "不对应任何真实账号。"
+  }
+}

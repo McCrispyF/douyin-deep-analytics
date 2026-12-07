@@ -1,0 +1,25 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python and local tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local analysis exports and sensitive material
+*.xlsx
+*.xls
+*.csv
+*.jsonl
+downloads/
+exports/
+screenshots/
+secrets/
+.env
+.env.*
+!.env.example
